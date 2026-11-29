@@ -1,58 +1,110 @@
-<div align="center" width="50">
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
-
-<h2>👋 أهلاً بك أنا أحمد منصور الصلوي</h2>
-<p><strong>Flutter Developer | Graphic Designer | Technical Trainer</strong></p>
-<p>مطور تطبيقات موبايل بـ <strong>Flutter & Dart</strong>، مطور أنظمة ويب ومحاسبية، ومصمم جرافيك وهويات بصرية بخلفية أكاديمية في علوم الحاسوب.</p>
-
-<details>
-<summary><strong>📌 نبذة سريعة وخبراتي العملية</strong></summary>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:02569B,100:0EA5E9&height=180&section=header&text=Ahmed%20Mansour%20Al-Salwi&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Systems%20%26%20Accounting%20Apps%20%7C%20Tech%20Trainer%20%26%20Graphic%20Designer&descAlignY=58&descSize=16" width="100%" alt="Ahmed Mansour Banner"/>
 
 <br>
 
-- 📱 **مطور تطبيقات موبايل (Flutter & Dart):** بناء أنظمة إدارة المعاهد التعليمية، تطبيقات محاسبية متكاملة، وتطبيقات لإدارة المهام والمنصات الاجتماعية.
-- 🖥️ **مبرمج أنظمة ومطور ويب:** تطوير أنظمة مبيعات بلغة **C#** وقواعد بيانات **SQL Server**، وتصميم واجهات ويب مستجيبة.
-- 🎨 **مصمم جرافيك ومدرب:** تدريب الطلاب على حزمة **Adobe (Photoshop, Illustrator, InDesign)**، الإشراف على الهويات البصرية ومشاريع التخرج، وتدريس مفاهيم الحاسوب والبرمجة.
+<!-- Typing Animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Tajawal&weight=700&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&repeat=true&width=650&lines=%D9%85%D8%B7%D9%88%D8%B1+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+(Flutter+%26+Dart);%D9%85%D8%B7%D9%88%D8%B1+%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%8A%D8%A9+%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9;%D9%85%D8%AF%D8%B1%D8%A8+%D8%AA%D9%82%D9%86%D9%8A+%D9%88%D9%85%D8%B5%D9%85%D9%85+%D9%87%D9%88%D9%8A%D8%A7%D8%AA+%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9" alt="Typing SVG" />
+</a>
 
-</details>
+<br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
-[![Email](https://img.shields.io/badge/Email-ahmed.kvk4%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmed.kvk4@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B967778262870-25D366?style=flat&logo=whatsapp&logoColor=white)](tel:+967778262870)
+<!-- Contact & Views Badges -->
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=02569B&label=PROFILE+VIEWS" alt="Profile Views"/>
+<a href="mailto:ahmed.kvk4@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-ahmed.kvk4%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="tel:+967778262870">
+  <img src="https://img.shields.io/badge/Call-%2B967778262870-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone 1"/>
+</a>
+<a href="tel:+967784672374">
+  <img src="https://img.shields.io/badge/Call-%2B967784672374-0F172A?style=for-the-badge&logo=phone&logoColor=white" alt="Phone 2"/>
+</a>
 
 </div>
 
-<hr></hr>
+<br>
 
-![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![semicolon](https://img.shields.io/badge/-%3A-orange)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white)
-![Sqlite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=Adobe%20Photoshop&logoColor=black)
-![Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat&logo=Adobe%20Illustrator&logoColor=black)
-![InDesign](https://img.shields.io/badge/Adobe%20InDesign-FF3366?style=flat&logo=Adobe%20InDesign&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual%20studio%20code&logoColor=white)
+---
+
+## 👨‍💻 نبذة عني | About Me
+
+<div dir="rtl">
+
+أنا **أحمد منصور الصلوي**، حاصل على **بكالوريوس علوم حاسوب من جامعة ذمار**، أجمع بين هندسة وتطوير البرمجيات، بناء الأنظمة المحاسبية والإدارية، التدريب التقني، والتصميم الجرافيكي. أركز على تقديم حلول عملية وسلسة بتجربة مستخدم واضحة، مع شغف مستمر بتبسيط المفاهيم التقنية وتأهيل الكوادر.
+
+</div>
+
+<details>
+<summary><strong>🎓 المؤهلات والشهادات المعتمدة</strong></summary>
+<br>
+
+- **بكالوريوس علوم حاسوب** — جامعة ذمار.
+- **شهادة معتمدة** في مهارات الإلقاء والتحدث أمام الجمهور.
+- **دورة تخصصية** في مهارات التواصل الأكاديمي الفعال.
+
+</details>
+
+<details>
+<summary><strong>💼 ملخص الخبرات والأدوار المهنية</strong></summary>
+<br>
+
+- **مطور تطبيقات موبايل (Flutter & Dart):** تطوير تطبيقات إدارة المعاهد التعليمية، الأنظمة المحاسبية وإدارة السندات والتقارير الختامية، وتطبيقات إدارة المهام والمنصات الاجتماعية.
+- **مبرمج أنظمة ومطور ويب:** تصميم وتنفيذ أنظمة مبيعات للمحلات التجارية باستخدام **C#** وقواعد بيانات **SQL Server**، وبناء واجهات ويب متجاوبة بـ **HTML5, CSS3, JavaScript, Bootstrap**.
+- **مدرب تقني ومصمم جرافيك:** تدريب الطلاب على حزمة **Adobe (Photoshop, Illustrator, InDesign)**، الإشراف على الهويات البصرية ومشاريع التخرج، وتدريس مواد الحاسوب والبرمجة.
+
+</details>
+
+<br>
+
+---
+
+## 🛠️ المهارات والتقنيات | Tech Stack & Design Tools
+
+### 📱 تطوير التطبيقات والأنظمة وقواعد البيانات
+<p align="left">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
+
+### 🌐 تطوير الويب والأدوات البرمجية
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+### 🎨 التصميم الجرافيكي والهوية البصرية
+<p align="left">
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=black" alt="Photoshop"/>
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=black" alt="Illustrator"/>
+  <img src="https://img.shields.io/badge/Adobe%20InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white" alt="InDesign"/>
+</p>
 
 ```dart
-// tools_I_use organized
+// Profile & Core Capabilities Snapshot
 
-class About extends Me {
-  const myProfile = {
-    "Name": "Ahmed Mansour Al-Salwi",
-    "Degree": "B.Sc. in Computer Science - Thamar University",
-    "MobileAndSystems": { "Flutter", "Dart", "C#", "SQL Server", "SQLite" },
-    "WebDevelopment": { "HTML5", "CSS3", "JavaScript", "Bootstrap" },
-    "GraphicDesign": { "Photoshop", "Illustrator", "InDesign" },
-    "SoftSkills": { "Public Speaking", "Creative Thinking", "Leadership & Time Management" }
+class AhmedMansourProfile {
+  final String name = "Ahmed Mansour Al-Salwi";
+  final String education = "B.Sc. in Computer Science - Thamar University";
+
+  final Map<String, List<String>> strengths = const {
+    "Mobile & Systems": ["Flutter", "Dart", "C#", "SQL Server", "SQLite"],
+    "Web UI": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+    "Creative & Brand": ["Photoshop", "Illustrator", "InDesign"],
+    "Leadership & Training": [
+      "Public Speaking",
+      "Creative Thinking",
+      "Time Management & Project Leadership",
+    ],
   };
 }
