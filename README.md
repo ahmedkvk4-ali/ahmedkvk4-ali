@@ -1,11 +1,14 @@
 <div align="center" width="50">
 
+<!-- استبدل assets/profile.jpg بمسار صورتك الحقيقي بعد رفعها في المستودع -->
 <img src="assets/profile.jpg" alt="أحمد منصور الصلوي" width="140" style="border-radius: 50%;" /> <br><br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
+
+<!-- بانر باسمك بدلاً من صورة الاسم السابق -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:02569B,100:0EA5E9&height=135&section=header&text=Ahmed%20Mansour%20Al-Salwi&fontSize=32&fontColor=FFFFFF&fontAlignY=42&desc=Flutter%20Developer%20%7C%20Graphic%20Designer%20%7C%20Technical%20Trainer&descAlignY=66&descSize=14" width="100%" alt="Ahmed Mansour Al-Salwi"/> <br><br>
+
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
 <h2>👋 أهلاً بك أنا أحمد منصور الصلوي</h2>
-<h3><code>Ahmed Mansour Al-Salwi</code></h3>
 <p><strong>Flutter Developer | Graphic Designer | Technical Trainer</strong></p>
 <p>مطور تطبيقات موبايل بـ <strong>Flutter & Dart</strong>، مطور أنظمة ويب ومحاسبية، ومصمم جرافيك وهويات بصرية بخلفية أكاديمية في علوم الحاسوب.</p>
 
@@ -20,7 +23,7 @@
 
 </details>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=ahmedkvk4-ali&style=flat&color=orange&label=PROFILE+VIEWS)
 [![Email](https://img.shields.io/badge/Email-ahmed.kvk4%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmed.kvk4@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-%2B967778262870-25D366?style=flat&logo=whatsapp&logoColor=white)](tel:+967778262870)
 
