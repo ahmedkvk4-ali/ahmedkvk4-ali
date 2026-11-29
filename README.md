@@ -5,6 +5,7 @@
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
 <h2>👋 أهلاً بك أنا أحمد منصور الصلوي</h2>
+<h3><code>Ahmed Mansour Al-Salwi</code></h3>
 <p><strong>Flutter Developer | Graphic Designer | Technical Trainer</strong></p>
 <p>مطور تطبيقات موبايل بـ <strong>Flutter & Dart</strong>، مطور أنظمة ويب ومحاسبية، ومصمم جرافيك وهويات بصرية بخلفية أكاديمية في علوم الحاسوب.</p>
 
