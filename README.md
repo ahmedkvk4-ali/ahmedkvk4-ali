@@ -5,8 +5,9 @@
 
 <br>
 
-<!-- أزل السطر التالي أو ارفع الصورة في المسار assets/profile.jpg لإظهارها -->
-<!-- <img src="assets/profile.jpg" alt="أحمد منصور الصلوي" width="130" /> -->
+<img src="profile.jpg" alt="أحمد منصور الصلوي" width="130" />
+
+<br><br>
 
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="320" />
 
