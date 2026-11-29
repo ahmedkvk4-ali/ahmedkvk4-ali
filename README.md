@@ -1,18 +1,15 @@
 <div align="center">
 
-<!-- بانر تعريفي باسمك -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:02569B,100:0EA5E9&height=130&section=header&text=Ahmed%20Mansour%20Al-Salwi&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Flutter%20Developer%20%7C%20Systems%20%26%20Accounting%20Apps%20%7C%20Trainer%20%26%20Graphic%20Designer&descAlignY=66&descSize=13" alt="Ahmed Mansour Al-Salwi" />
+<img src="profile.jpg" alt="أحمد منصور الصلوي" width="130" />
+
+<h1>أحمد منصور الصلوي | Ahmed Mansour Al-Salwi</h1>
+<p><strong>Flutter Developer | Systems & Accounting Apps | Technical Trainer | Graphic Designer</strong></p>
 
 <br>
 
-<img src="profile.jpg" alt="أحمد منصور الصلوي" width="130" />
-
-<br><br>
-
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="320" />
 
-<h2>👋 أهلاً بك أنا أحمد منصور الصلوي</h2>
-<p><strong>Flutter Developer | Graphic Designer | Technical Trainer</strong></p>
+<h2>👋 أهلاً بك في صفحتي</h2>
 
 <div dir="rtl">
 مطور تطبيقات موبايل بـ <strong>Flutter & Dart</strong>، ومطور أنظمة ويب ومحاسبية، ومصمم جرافيك وهويات بصرية حاصل على <strong>بكالوريوس علوم حاسوب — جامعة ذمار</strong>.
