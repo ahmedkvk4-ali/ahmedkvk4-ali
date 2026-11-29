@@ -1,13 +1,36 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:02569B,100:0EA5E9&height=180&section=header&text=Ahmed%20Mansour%20Al-Salwi&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Systems%20%26%20Accounting%20Apps%20%7C%20Tech%20Trainer%20%26%20Graphic%20Designer&descAlignY=58&descSize=16" width="100%" alt="Ahmed Mansour Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:02569B,100:0EA5E9&height=175&section=header&text=Ahmed%20Mansour%20Al-Salwi&fontSize=36&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Systems%20%26%20Accounting%20Apps%20%7C%20Tech%20Trainer%20%26%20Graphic%20Designer&descAlignY=58&descSize=15" width="100%" alt="Ahmed Mansour Banner"/>
+
+<br>
+
+<!-- Profile Image + Welcome Card -->
+<table>
+  <tr>
+    <td align="center" valign="middle" width="220">
+      <img src="assets/profile.jpg" width="175" style="border-radius: 50%;" alt="أحمد منصور الصلوي"/>
+      <br>
+      <sub><b>أحمد منصور الصلوي</b></sub>
+    </td>
+    <td valign="middle">
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="24" alt="Wave"/> أهلاً بك في صفحتي الشخصية</h3>
+      <p>
+        خريج <strong>بكالوريوس علوم حاسوب — جامعة ذمار</strong>، أجمع بين بناء تطبيقات الموبايل بـ <strong>Flutter & Dart</strong>، تطوير الأنظمة المحاسبية والإدارية، التدريب التقني، وتصميم الهويات البصرية.
+      </p>
+      <p>
+        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="18" alt="Laptop"/> أركز على جودة الكود وتجربة المستخدم &nbsp;|&nbsp;
+        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Artist%20Palette.png" width="18" alt="Palette"/> شغوف بالتصميم والإبداع البصري
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Tajawal&weight=700&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&repeat=true&width=650&lines=%D9%85%D8%B7%D9%88%D8%B1+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+(Flutter+%26+Dart);%D9%85%D8%B7%D9%88%D8%B1+%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%8A%D8%A9+%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9;%D9%85%D8%AF%D8%B1%D8%A8+%D8%AA%D9%82%D9%86%D9%8A+%D9%88%D9%85%D8%B5%D9%85%D9%85+%D9%87%D9%88%D9%8A%D8%A7%D8%AA+%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Tajawal&weight=700&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&repeat=true&width=680&lines=%D9%85%D8%B7%D9%88%D8%B1+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+(Flutter+%26+Dart);%D9%85%D8%B7%D9%88%D8%B1+%D8%A7%D%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%8A%D8%A9+%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9;%D9%85%D8%AF%D8%B1%D8%A8+%D8%AA%D9%82%D9%86%D9%8A+%D9%88%D9%85%D8%B5%D9%85%D9%85+%D9%87%D9%88%D9%8A%D8%A7%D8%AA+%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9" alt="Typing SVG" />
 </a>
 
 <br>
@@ -30,15 +53,9 @@
 
 ---
 
-## 👨‍💻 نبذة عني | About Me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="28" alt="Dev"/> نبذة عني والخبرات | About & Experience
 
-<div dir="rtl">
-
-أنا **أحمد منصور الصلوي**، حاصل على **بكالوريوس علوم حاسوب من جامعة ذمار**، أجمع بين هندسة وتطوير البرمجيات، بناء الأنظمة المحاسبية والإدارية، التدريب التقني، والتصميم الجرافيكي. أركز على تقديم حلول عملية وسلسة بتجربة مستخدم واضحة، مع شغف مستمر بتبسيط المفاهيم التقنية وتأهيل الكوادر.
-
-</div>
-
-<details>
+<details open>
 <summary><strong>🎓 المؤهلات والشهادات المعتمدة</strong></summary>
 <br>
 
@@ -49,7 +66,7 @@
 </details>
 
 <details>
-<summary><strong>💼 ملخص الخبرات والأدوار المهنية</strong></summary>
+<summary><strong>💼 الخبرات والأدوار المهنية</strong></summary>
 <br>
 
 - **مطور تطبيقات موبايل (Flutter & Dart):** تطوير تطبيقات إدارة المعاهد التعليمية، الأنظمة المحاسبية وإدارة السندات والتقارير الختامية، وتطبيقات إدارة المهام والمنصات الاجتماعية.
@@ -62,7 +79,7 @@
 
 ---
 
-## 🛠️ المهارات والتقنيات | Tech Stack & Design Tools
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="26" alt="Tools"/> المهارات والتقنيات | Tech Stack & Design Tools
 
 ### 📱 تطوير التطبيقات والأنظمة وقواعد البيانات
 <p align="left">
